@@ -116,7 +116,7 @@ export default function GetStarted() {
               letterSpacing: '-0.02em',
             }}
           >
-            Ready to meet your next creative hire?
+            Ready to meet your next marketing hire?
           </h2>
           <p
             className="reveal"
@@ -129,7 +129,7 @@ export default function GetStarted() {
               lineHeight: 1.65,
             }}
           >
-            No commitment. Just a conversation with a recruiter who understands brand and design.
+            No commitment. Just a conversation with a recruiter who understands marketing teams.
           </p>
 
           <div

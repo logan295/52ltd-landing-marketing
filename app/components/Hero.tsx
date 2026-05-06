@@ -3,16 +3,16 @@
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
 const roles = [
-  'Art Director',
-  'Brand Designer',
-  'Creative Director',
-  'Motion Designer',
-  'Graphic Designer',
-  'Visual Designer',
-  'Design Strategist',
-  'Content Designer',
-  'Illustrator',
-  'Production Designer',
+  'Performance Marketer',
+  'Growth Manager',
+  'Brand Strategist',
+  'Content Strategist',
+  'SEO Manager',
+  'Paid Media Manager',
+  'Email Marketer',
+  'Marketing Director',
+  'Product Marketer',
+  'Creative Strategist',
 ]
 
 const stats = [
@@ -44,7 +44,7 @@ export default function Hero() {
             className="reveal section-label"
             style={{ fontFamily: 'var(--font-primary)', fontSize: '0.875rem', fontWeight: 700, letterSpacing: '0.16em', textTransform: 'uppercase', color: 'var(--color-blue)', marginBottom: '20px', display: 'block' }}
           >
-            Brand &amp; Creative Talent
+            DIGITAL MARKETING TALENT
           </p>
 
           <h1
@@ -59,8 +59,8 @@ export default function Hero() {
               maxWidth: '760px',
             }}
           >
-            Build the design team<br />
-            <span style={{ color: '#1B2428' }}>your brand deserves.</span>
+            Find the marketing talent<br />
+            <span style={{ color: '#1B2428' }}>your growth demands.</span>
           </h1>
 
           <p
@@ -74,7 +74,7 @@ export default function Hero() {
               maxWidth: '520px',
             }}
           >
-            52 Limited places Art Directors, Brand Designers, and Creative Directors with companies building world-class in-house creative teams. Boutique. Senior-led. Nationally.
+            52 Limited places Performance Marketers, Brand Strategists, and Growth Leaders with companies building world-class marketing teams. Boutique. Senior-led. Nationally.
           </p>
 
           <div

@@ -6,18 +6,18 @@ import { useScrollReveal } from '../hooks/useScrollReveal'
 const cards = [
   {
     number: '01',
-    headline: 'Your agency work is outpacing your in-house team',
-    body: 'Growing brands need internal creative talent that moves as fast as the business. We place designers who thrive in fast-moving, brand-driven environments.',
+    headline: 'You need marketers who own the number',
+    body: 'Generalists won\'t cut it. We place performance-driven marketers who tie everything back to pipeline, CAC, and revenue.',
   },
   {
     number: '02',
-    headline: 'You need a Creative Director, not just a designer',
-    body: 'Senior creative leadership is the hardest search. Every candidate we send has been vetted for strategic thinking, craft, and team leadership — not just portfolio quality.',
+    headline: 'Your brand and growth teams are misaligned',
+    body: 'The best marketing hires speak both languages. We vet for strategic thinking and executional range.',
   },
   {
     number: '03',
-    headline: 'The last hire didn\'t match the brand culture',
-    body: 'Creative fit is everything. Our process includes brand sensibility assessment, work style evaluation, and culture alignment — before you ever see a portfolio.',
+    headline: 'You\'ve hired marketers who can\'t scale',
+    body: 'Early-stage skills don\'t always transfer to growth-stage demands. We find people who\'ve done it before at your next level.',
   },
 ]
 
